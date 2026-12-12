@@ -1,0 +1,81 @@
+* {
+    background-image: none;
+    box-shadow: none;
+    transition: all 0.3s cubic-bezier(.55, 0.0, .28, 1.682);
+}
+
+/* Main window background */
+window {
+    background-color: rgba(10, 15, 12, 0.85);
+}
+
+/* Container grid spacing to center your row */
+grid {
+    margin: 200px;
+    background-color: transparent;
+    min-height: 200px;
+}
+
+/* Base button configuration with Height to Width 2:1 ratio (Width: 60px, Height: 120px) */
+button {
+    color: #E0E2E0;
+    background-color: rgba(43, 48, 59, 1);
+    outline-style: none;
+    border: none;
+    border-width: 0px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 20%;
+    box-shadow: none;
+    text-shadow: none;
+    
+    /* Enforcing Height to Width 2:1 ratio */
+    min-width: 30px;
+    
+    /* Uniform rounded corners across all buttons */
+    border-radius: 8px;
+    margin: 4px;
+}
+
+button:focus {
+    background-color: #5e7356;
+    background-size: 25%;
+}
+
+button:hover {
+    background-color: #2D5A3D;
+    color: #FFFFFF;
+    background-size: 28%;
+    border-radius: 8px;
+}
+
+/* Icon sources and uniform border-radius for all items */
+#lock {
+    background-image: image(url("/usr/share/wlogout/icons/lock.png"), url("/usr/local/share/wlogout/icons/lock.png"));
+    border-radius: 8px;
+}
+
+#logout {
+    background-image: image(url("/usr/share/wlogout/icons/logout.png"), url("/usr/local/share/wlogout/icons/logout.png"));
+    border-radius: 8px;
+}
+
+#shutdown {
+    background-image: image(url("/usr/share/wlogout/icons/shutdown.png"), url("/usr/local/share/wlogout/icons/shutdown.png"));
+    border-radius: 8px;
+}
+
+#reboot {
+    background-image: image(url("/usr/share/wlogout/icons/reboot.png"), url("/usr/local/share/wlogout/icons/reboot.png"));
+    border-radius: 8px;
+}
+
+#suspend {
+    background-image: image(url("/usr/share/wlogout/icons/suspend.png"), url("/usr/local/share/wlogout/icons/suspend.png"));
+    border-radius: 8px;
+}
+
+#hibernate {
+    background-image: image(url("/usr/share/wlogout/icons/hibernate.png"), url("/usr/local/share/wlogout/icons/hibernate.png"));
+    border-radius: 8px;
+}
