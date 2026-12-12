@@ -1,0 +1,136 @@
+* {
+    border: none;
+    border-radius: 10px;
+    font-family: "JetBrainsMono Nerd Font Propo";
+    font-weight: 700;
+    font-size: 12px;
+
+    min-height: 0;
+    margin: 0;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+tooltip {
+    background: #182019;
+    border: 1px solid #4a6350;
+}
+tooltip label {
+    color: #dbf3d7; /* Brightened label text */
+}
+
+#workspaces {
+    background-color: #0b0f0c;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#workspaces button {
+    min-width: 15px;
+    transition: all 0.2s ease-in-out;
+    margin: 0 2px;
+    padding: 0 5px;
+    border-radius: 5px;
+    background-color: #1e2920;
+    color: #b3d7b9; /* Brightened inactive workspace text */
+}
+
+#workspaces button.focused {
+    min-width: 50px;
+    background: #aae0b3; /* Lighter, vibrant sage focus */
+    color: #0b0f0c;
+}
+
+#backlight {
+    background-color: #1e2920;
+    color: #c9ebd0; /* Brightened light-green text */
+    padding: 0 5px;
+    margin-left: 10px;
+    border-radius: 5px;
+    border: solid 1px #57795e; /* Brightened border accent */
+}
+
+#clock {
+    font-weight: 800;
+    font-size: 16px;
+    background: #151d16;
+    padding: 2px 20px;
+    color: #e3ffe0; /* Lighter, glowing mint clock */
+}
+
+#battery, #pulseaudio {
+    background-color: #aae0b3; /* Lighter pastel mint fill */
+    color: #0b0f0c;
+    padding: 5px;
+    margin-left: 10px;
+    border-radius: 5px;
+}
+
+#battery.charging {
+    background-color: #589362; /* Lighter charging green */
+    color: #ffffff;
+    padding: 0 5px;
+    margin-left: 10px;
+    border-radius: 5px;
+}
+
+#network {
+    background-color: #1e2920;
+    color: #c9ebd0;
+    padding: 0 5px;
+    margin-left: 10px;
+    border-radius: 5px;
+    border: solid 2px;
+    border-color: #57795e;
+}
+
+#cpu {
+    min-width: 60px;
+    background-color: #1e2920;
+    color: #c9ebd0;
+    padding: 0 5px;
+    margin-left: 10px;
+    border-radius: 5px;
+    border: dashed 1px #57795e;
+}
+
+#custom-notification {
+    min-width: 15px;
+    background-color: #1e2920;
+    color: #c9ebd0;
+    padding: 0 5px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: solid 2px;
+    border-color: #57795e;
+}
+
+#mpris {
+    background-color: #1e2920;
+    color: #c9ebd0;
+    margin-left: 10px;
+    border-radius: 5px;
+    font-weight: 700;
+    padding: 0 20px;
+    border: solid 2px;
+    border-color: #57795e;
+}
+
+
+#custom-space {
+  min-width: 50px;
+  margin-right: 10px;
+}
+
+#custom-planify {
+  background-color: #1e2920;
+  min-width: 20px;
+  padding: 0 10px;
+  border-radius: 10px;
+  border: solid 2px;
+  border-color: #57795e;
+  margin-left: 10px;
+}
+
